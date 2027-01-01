@@ -9,7 +9,7 @@
 
 ## 試す
 
-**[ブラウザで試作を動かす](https://USERNAME.github.io/motibeya/)**
+**[ブラウザで試作を動かす](https://padatarooo.github.io/motibeya/)**
 
 パソコンでもスマホでも動きます。インストールやログインはいりません。
 動画で見るときは [motibeya.mp4](motibeya.mp4)（1分46秒、音なし）をどうぞ。
